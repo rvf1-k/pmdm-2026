@@ -2,7 +2,8 @@
 *.docx
 *test.md
 *secret.md
-presentaciones/
 *propuestas-cambios.md
 CLAUDE.md
+/assets/presentaciones/
+/assets/aules-tareas-html/
 /assets/repositorio-examenes/
